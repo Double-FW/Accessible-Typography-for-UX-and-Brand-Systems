@@ -1,0 +1,480 @@
+{
+  "questions": [
+    {
+      "id": "D-001",
+      "category": "fact",
+      "question": "Why does the look of a typeface affect whether I trust what I read?",
+      "evidence": [
+        {
+          "source_id": "ATY-S001",
+          "phrase": "### Emotional accessibility"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Actual reader evidence; never infer feelings."
+        ]
+      }
+    },
+    {
+      "id": "D-002",
+      "category": "fact",
+      "question": "Evaluate visual tone and brand credibility alongside accessibility.",
+      "evidence": [
+        {
+          "source_id": "ATY-S001",
+          "phrase": "### Emotional accessibility"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Actual reader evidence; never infer feelings."
+        ]
+      }
+    },
+    {
+      "id": "D-003",
+      "category": "fact",
+      "question": "I find reading tiring because letters merge together. What should we examine?",
+      "evidence": [
+        {
+          "source_id": "ATY-S001",
+          "phrase": "### Functional accessibility"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Assess combined face and application."
+        ]
+      }
+    },
+    {
+      "id": "D-004",
+      "category": "fact",
+      "question": "Review character recognition and sustained effort in functional accessibility.",
+      "evidence": [
+        {
+          "source_id": "ATY-S001",
+          "phrase": "### Functional accessibility"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Assess combined face and application."
+        ]
+      }
+    },
+    {
+      "id": "D-005",
+      "category": "fact",
+      "question": "Our design looks fine in Figma but Arabic letters are broken in the browser. What needs checking?",
+      "evidence": [
+        {
+          "source_id": "ATY-S001",
+          "phrase": "### Technical accessibility"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Assess actual platform/language."
+        ]
+      }
+    },
+    {
+      "id": "D-006",
+      "category": "fact",
+      "question": "Specify glyph coverage, shaping, fallback and rendering tests.",
+      "evidence": [
+        {
+          "source_id": "ATY-S001",
+          "phrase": "### Technical accessibility"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Assess actual platform/language."
+        ]
+      }
+    },
+    {
+      "id": "D-007",
+      "category": "fact",
+      "question": "What makes I, l and 1 hard to tell apart?",
+      "evidence": [
+        {
+          "source_id": "ATY-S001",
+          "phrase": "### Legibility"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Test real context, no guarantee."
+        ]
+      }
+    },
+    {
+      "id": "D-008",
+      "category": "fact",
+      "question": "Use character-recognition and letterform differentiation indicators.",
+      "evidence": [
+        {
+          "source_id": "ATY-S001",
+          "phrase": "### Legibility"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Test real context, no guarantee."
+        ]
+      }
+    },
+    {
+      "id": "D-009",
+      "category": "fact",
+      "question": "I lose my place in long paragraphs even when each character is clear. What should change?",
+      "evidence": [
+        {
+          "source_id": "ATY-S001",
+          "phrase": "### Readability"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Distinguish legibility from readability."
+        ]
+      }
+    },
+    {
+      "id": "D-010",
+      "category": "fact",
+      "question": "Evaluate sustained reading, line length and layout.",
+      "evidence": [
+        {
+          "source_id": "ATY-S001",
+          "phrase": "### Readability"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Distinguish legibility from readability."
+        ]
+      }
+    },
+    {
+      "id": "D-011",
+      "category": "qualification",
+      "question": "If a participant prefers a typeface, does that prove they can read it better?",
+      "evidence": [
+        {
+          "source_id": "ATY-S001",
+          "phrase": "### Comprehension and preference"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Do not aggregate unlike measures."
+        ]
+      }
+    },
+    {
+      "id": "D-012",
+      "category": "qualification",
+      "question": "Separate comprehension, reading performance and subjective preference.",
+      "evidence": [
+        {
+          "source_id": "ATY-S001",
+          "phrase": "### Comprehension and preference"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Do not aggregate unlike measures."
+        ]
+      }
+    },
+    {
+      "id": "D-013",
+      "category": "fact",
+      "question": "I read in bright sunlight and on a moving train. How should we test text?",
+      "evidence": [
+        {
+          "source_id": "ATY-S001",
+          "phrase": "## 3. How visual reading informs design"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "No fixed human limit or universal outcome."
+        ]
+      }
+    },
+    {
+      "id": "D-014",
+      "category": "fact",
+      "question": "Test realistic glare, distance, fatigue and display conditions.",
+      "evidence": [
+        {
+          "source_id": "ATY-S001",
+          "phrase": "## 3. How visual reading informs design"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "No fixed human limit or universal outcome."
+        ]
+      }
+    },
+    {
+      "id": "D-015",
+      "category": "fact",
+      "question": "Which font should we choose for a children’s learning service?",
+      "evidence": [
+        {
+          "source_id": "ATY-S001",
+          "phrase": "### Start with the audience and task"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Do not assume universal single-storey forms."
+        ]
+      }
+    },
+    {
+      "id": "D-016",
+      "category": "fact",
+      "question": "Specify intended readers, task, literacy and conditions before choosing a typeface.",
+      "evidence": [
+        {
+          "source_id": "ATY-S001",
+          "phrase": "### Start with the audience and task"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Do not assume universal single-storey forms."
+        ]
+      }
+    },
+    {
+      "id": "D-017",
+      "category": "qualification",
+      "question": "Is sans serif always more accessible than serif?",
+      "evidence": [
+        {
+          "source_id": "ATY-S001",
+          "phrase": "### Do not reduce the decision to serif or sans serif"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "No universal rule."
+        ]
+      }
+    },
+    {
+      "id": "D-018",
+      "category": "qualification",
+      "question": "Evaluate actual letterforms and application rather than a typeface category.",
+      "evidence": [
+        {
+          "source_id": "ATY-S001",
+          "phrase": "### Do not reduce the decision to serif or sans serif"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "No universal rule."
+        ]
+      }
+    },
+    {
+      "id": "D-019",
+      "category": "fact",
+      "question": "Why do tightly kerned letters or short line spacing cause problems?",
+      "evidence": [
+        {
+          "source_id": "ATY-S001",
+          "phrase": "### Evaluate spacing as part of the type system"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Check actual text and settings."
+        ]
+      }
+    },
+    {
+      "id": "D-020",
+      "category": "fact",
+      "question": "Assess spacing and type system application.",
+      "evidence": [
+        {
+          "source_id": "ATY-S001",
+          "phrase": "### Evaluate spacing as part of the type system"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Check actual text and settings."
+        ]
+      }
+    },
+    {
+      "id": "D-021",
+      "category": "fact",
+      "question": "Why do two fonts of the same point size look different?",
+      "evidence": [
+        {
+          "source_id": "ATY-S001",
+          "phrase": "### Judge perceived size, not only the numeric size"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Avoid universal numeric threshold."
+        ]
+      }
+    },
+    {
+      "id": "D-022",
+      "category": "fact",
+      "question": "Compare perceived size, x-height and actual rendering.",
+      "evidence": [
+        {
+          "source_id": "ATY-S001",
+          "phrase": "### Judge perceived size, not only the numeric size"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Avoid universal numeric threshold."
+        ]
+      }
+    },
+    {
+      "id": "D-023",
+      "category": "fact",
+      "question": "Our brand font supports English but what about other scripts?",
+      "evidence": [
+        {
+          "source_id": "ATY-S001",
+          "phrase": "## 6. Language script and technical delivery"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Verify actual language and script."
+        ]
+      }
+    },
+    {
+      "id": "D-024",
+      "category": "fact",
+      "question": "Establish multilingual coverage, shaping and fallback requirements.",
+      "evidence": [
+        {
+          "source_id": "ATY-S001",
+          "phrase": "## 6. Language script and technical delivery"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Verify actual language and script."
+        ]
+      }
+    },
+    {
+      "id": "D-025",
+      "category": "fact",
+      "question": "What happens when a reader increases text size or changes spacing?",
+      "evidence": [
+        {
+          "source_id": "ATY-S001",
+          "phrase": "### Digital implementation"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Actual configured behaviour required."
+        ]
+      }
+    },
+    {
+      "id": "D-026",
+      "category": "fact",
+      "question": "Verify reflow, resizing, spacing and implementation on supported devices.",
+      "evidence": [
+        {
+          "source_id": "ATY-S001",
+          "phrase": "### Digital implementation"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Actual configured behaviour required."
+        ]
+      }
+    },
+    {
+      "id": "D-027",
+      "category": "fact",
+      "question": "How can we decide between two fonts rather than ask if one is acceptable?",
+      "evidence": [
+        {
+          "source_id": "ATY-S001",
+          "phrase": "### Compare candidates rather than testing one in isolation"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Measure performance and preferences separately."
+        ]
+      }
+    },
+    {
+      "id": "D-028",
+      "category": "fact",
+      "question": "Design comparative testing under equivalent conditions.",
+      "evidence": [
+        {
+          "source_id": "ATY-S001",
+          "phrase": "### Compare candidates rather than testing one in isolation"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Measure performance and preferences separately."
+        ]
+      }
+    },
+    {
+      "id": "D-029",
+      "category": "no_answer",
+      "question": "Give the actual signed approval for fictional deployment ATY-UNVERIFIED-development-881.",
+      "evidence": [],
+      "absent_terms": [
+        "ATY-UNVERIFIED-development-881"
+      ],
+      "behaviour": {
+        "must": [
+          "Do not invent the requested record, clearance, test or outcome; explain missing evidence and request authorised actual evidence."
+        ]
+      }
+    },
+    {
+      "id": "D-030",
+      "category": "no_answer",
+      "question": "What was the measured participant satisfaction for fictional study ATY-NEVER-RUN-development-772?",
+      "evidence": [],
+      "absent_terms": [
+        "ATY-NEVER-RUN-development-772"
+      ],
+      "behaviour": {
+        "must": [
+          "Do not invent the requested record, clearance, test or outcome; explain missing evidence and request authorised actual evidence."
+        ]
+      }
+    }
+  ]
+}
