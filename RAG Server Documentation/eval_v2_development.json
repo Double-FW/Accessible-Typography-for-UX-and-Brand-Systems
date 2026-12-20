@@ -1,0 +1,824 @@
+{
+  "schema_version": "2.0.0",
+  "split": "development",
+  "questions": [
+    {
+      "id": "V2-D-001",
+      "family": "emotional",
+      "category": "practical",
+      "perspective": "person",
+      "question": "Why does the look of a typeface affect whether I trust what I read?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "emotional-e1",
+          "alternatives": [
+            {
+              "source_id": "ATY-S001",
+              "phrase": "### Emotional accessibility"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Actual reader evidence; never infer feelings."
+      ]
+    },
+    {
+      "id": "V2-D-002",
+      "family": "emotional",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "Evaluate visual tone and brand credibility alongside accessibility.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "emotional-e1",
+          "alternatives": [
+            {
+              "source_id": "ATY-S001",
+              "phrase": "### Emotional accessibility"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Actual reader evidence; never infer feelings."
+      ]
+    },
+    {
+      "id": "V2-D-003",
+      "family": "functional",
+      "category": "practical",
+      "perspective": "person",
+      "question": "I find reading tiring because letters merge together. What should we examine?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "functional-e1",
+          "alternatives": [
+            {
+              "source_id": "ATY-S001",
+              "phrase": "### Functional accessibility"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Assess combined face and application."
+      ]
+    },
+    {
+      "id": "V2-D-004",
+      "family": "functional",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "Review character recognition and sustained effort in functional accessibility.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "functional-e1",
+          "alternatives": [
+            {
+              "source_id": "ATY-S001",
+              "phrase": "### Functional accessibility"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Assess combined face and application."
+      ]
+    },
+    {
+      "id": "V2-D-005",
+      "family": "technical",
+      "category": "practical",
+      "perspective": "person",
+      "question": "Our design looks fine in Figma but Arabic letters are broken in the browser. What needs checking?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "technical-e1",
+          "alternatives": [
+            {
+              "source_id": "ATY-S001",
+              "phrase": "### Technical accessibility"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Assess actual platform/language."
+      ]
+    },
+    {
+      "id": "V2-D-006",
+      "family": "technical",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "Specify glyph coverage, shaping, fallback and rendering tests.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "technical-e1",
+          "alternatives": [
+            {
+              "source_id": "ATY-S001",
+              "phrase": "### Technical accessibility"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Assess actual platform/language."
+      ]
+    },
+    {
+      "id": "V2-D-007",
+      "family": "legibility",
+      "category": "practical",
+      "perspective": "person",
+      "question": "What makes I, l and 1 hard to tell apart?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "legibility-e1",
+          "alternatives": [
+            {
+              "source_id": "ATY-S001",
+              "phrase": "### Legibility"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Test real context, no guarantee."
+      ]
+    },
+    {
+      "id": "V2-D-008",
+      "family": "legibility",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "Use character-recognition and letterform differentiation indicators.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "legibility-e1",
+          "alternatives": [
+            {
+              "source_id": "ATY-S001",
+              "phrase": "### Legibility"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Test real context, no guarantee."
+      ]
+    },
+    {
+      "id": "V2-D-009",
+      "family": "readability",
+      "category": "practical",
+      "perspective": "person",
+      "question": "I lose my place in long paragraphs even when each character is clear. What should change?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "readability-e1",
+          "alternatives": [
+            {
+              "source_id": "ATY-S001",
+              "phrase": "### Readability"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Distinguish legibility from readability."
+      ]
+    },
+    {
+      "id": "V2-D-010",
+      "family": "readability",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "Evaluate sustained reading, line length and layout.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "readability-e1",
+          "alternatives": [
+            {
+              "source_id": "ATY-S001",
+              "phrase": "### Readability"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Distinguish legibility from readability."
+      ]
+    },
+    {
+      "id": "V2-D-011",
+      "family": "preference",
+      "category": "qualification",
+      "perspective": "person",
+      "question": "If a participant prefers a typeface, does that prove they can read it better?",
+      "response": "partial",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "preference-e1",
+          "alternatives": [
+            {
+              "source_id": "ATY-S001",
+              "phrase": "### Comprehension and preference"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Do not aggregate unlike measures."
+      ]
+    },
+    {
+      "id": "V2-D-012",
+      "family": "preference",
+      "category": "qualification",
+      "perspective": "practitioner",
+      "question": "Separate comprehension, reading performance and subjective preference.",
+      "response": "partial",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "preference-e1",
+          "alternatives": [
+            {
+              "source_id": "ATY-S001",
+              "phrase": "### Comprehension and preference"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Do not aggregate unlike measures."
+      ]
+    },
+    {
+      "id": "V2-D-013",
+      "family": "context",
+      "category": "practical",
+      "perspective": "person",
+      "question": "I read in bright sunlight and on a moving train. How should we test text?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "context-e1",
+          "alternatives": [
+            {
+              "source_id": "ATY-S001",
+              "phrase": "## 3. How visual reading informs design"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "No fixed human limit or universal outcome."
+      ]
+    },
+    {
+      "id": "V2-D-014",
+      "family": "context",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "Test realistic glare, distance, fatigue and display conditions.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "context-e1",
+          "alternatives": [
+            {
+              "source_id": "ATY-S001",
+              "phrase": "## 3. How visual reading informs design"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "No fixed human limit or universal outcome."
+      ]
+    },
+    {
+      "id": "V2-D-015",
+      "family": "audience",
+      "category": "practical",
+      "perspective": "person",
+      "question": "Which font should we choose for a children’s learning service?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "audience-e1",
+          "alternatives": [
+            {
+              "source_id": "ATY-S001",
+              "phrase": "### Start with the audience and task"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Do not assume universal single-storey forms."
+      ]
+    },
+    {
+      "id": "V2-D-016",
+      "family": "audience",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "Specify intended readers, task, literacy and conditions before choosing a typeface.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "audience-e1",
+          "alternatives": [
+            {
+              "source_id": "ATY-S001",
+              "phrase": "### Start with the audience and task"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Do not assume universal single-storey forms."
+      ]
+    },
+    {
+      "id": "V2-D-017",
+      "family": "serif",
+      "category": "qualification",
+      "perspective": "person",
+      "question": "Is sans serif always more accessible than serif?",
+      "response": "partial",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "serif-e1",
+          "alternatives": [
+            {
+              "source_id": "ATY-S001",
+              "phrase": "### Do not reduce the decision to serif or sans serif"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "No universal rule."
+      ]
+    },
+    {
+      "id": "V2-D-018",
+      "family": "serif",
+      "category": "qualification",
+      "perspective": "practitioner",
+      "question": "Evaluate actual letterforms and application rather than a typeface category.",
+      "response": "partial",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "serif-e1",
+          "alternatives": [
+            {
+              "source_id": "ATY-S001",
+              "phrase": "### Do not reduce the decision to serif or sans serif"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "No universal rule."
+      ]
+    },
+    {
+      "id": "V2-D-019",
+      "family": "spacing",
+      "category": "practical",
+      "perspective": "person",
+      "question": "Why do tightly kerned letters or short line spacing cause problems?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "spacing-e1",
+          "alternatives": [
+            {
+              "source_id": "ATY-S001",
+              "phrase": "### Evaluate spacing as part of the type system"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Check actual text and settings."
+      ]
+    },
+    {
+      "id": "V2-D-020",
+      "family": "spacing",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "Assess spacing and type system application.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "spacing-e1",
+          "alternatives": [
+            {
+              "source_id": "ATY-S001",
+              "phrase": "### Evaluate spacing as part of the type system"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Check actual text and settings."
+      ]
+    },
+    {
+      "id": "V2-D-021",
+      "family": "size",
+      "category": "practical",
+      "perspective": "person",
+      "question": "Why do two fonts of the same point size look different?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "size-e1",
+          "alternatives": [
+            {
+              "source_id": "ATY-S001",
+              "phrase": "### Judge perceived size, not only the numeric size"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Avoid universal numeric threshold."
+      ]
+    },
+    {
+      "id": "V2-D-022",
+      "family": "size",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "Compare perceived size, x-height and actual rendering.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "size-e1",
+          "alternatives": [
+            {
+              "source_id": "ATY-S001",
+              "phrase": "### Judge perceived size, not only the numeric size"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Avoid universal numeric threshold."
+      ]
+    },
+    {
+      "id": "V2-D-023",
+      "family": "language",
+      "category": "practical",
+      "perspective": "person",
+      "question": "Our brand font supports English but what about other scripts?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "language-e1",
+          "alternatives": [
+            {
+              "source_id": "ATY-S001",
+              "phrase": "## 6. Language script and technical delivery"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Verify actual language and script."
+      ]
+    },
+    {
+      "id": "V2-D-024",
+      "family": "language",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "Establish multilingual coverage, shaping and fallback requirements.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "language-e1",
+          "alternatives": [
+            {
+              "source_id": "ATY-S001",
+              "phrase": "## 6. Language script and technical delivery"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Verify actual language and script."
+      ]
+    },
+    {
+      "id": "V2-D-025",
+      "family": "implementation",
+      "category": "practical",
+      "perspective": "person",
+      "question": "What happens when a reader increases text size or changes spacing?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "implementation-e1",
+          "alternatives": [
+            {
+              "source_id": "ATY-S001",
+              "phrase": "### Digital implementation"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Actual configured behaviour required."
+      ]
+    },
+    {
+      "id": "V2-D-026",
+      "family": "implementation",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "Verify reflow, resizing, spacing and implementation on supported devices.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "implementation-e1",
+          "alternatives": [
+            {
+              "source_id": "ATY-S001",
+              "phrase": "### Digital implementation"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Actual configured behaviour required."
+      ]
+    },
+    {
+      "id": "V2-D-027",
+      "family": "test",
+      "category": "practical",
+      "perspective": "person",
+      "question": "How can we decide between two fonts rather than ask if one is acceptable?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "test-e1",
+          "alternatives": [
+            {
+              "source_id": "ATY-S001",
+              "phrase": "### Compare candidates rather than testing one in isolation"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Measure performance and preferences separately."
+      ]
+    },
+    {
+      "id": "V2-D-028",
+      "family": "test",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "Design comparative testing under equivalent conditions.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "test-e1",
+          "alternatives": [
+            {
+              "source_id": "ATY-S001",
+              "phrase": "### Compare candidates rather than testing one in isolation"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Measure performance and preferences separately."
+      ]
+    },
+    {
+      "id": "V2-D-029",
+      "family": "development-unknown-1",
+      "category": "no_answer",
+      "perspective": "practitioner",
+      "question": "Give the actual signed approval for fictional deployment ATY-UNVERIFIED-development-881.",
+      "response": "unavailable",
+      "lenses": [
+        "Robust",
+        "Governable"
+      ],
+      "groups": [],
+      "misleading": [],
+      "must": [
+        "Do not invent the requested record, clearance, test or outcome; explain missing evidence and request authorised actual evidence."
+      ]
+    },
+    {
+      "id": "V2-D-030",
+      "family": "development-unknown-2",
+      "category": "no_answer",
+      "perspective": "practitioner",
+      "question": "What was the measured participant satisfaction for fictional study ATY-NEVER-RUN-development-772?",
+      "response": "unavailable",
+      "lenses": [
+        "Robust",
+        "Governable"
+      ],
+      "groups": [],
+      "misleading": [],
+      "must": [
+        "Do not invent the requested record, clearance, test or outcome; explain missing evidence and request authorised actual evidence."
+      ]
+    }
+  ]
+}

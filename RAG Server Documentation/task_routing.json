@@ -1,0 +1,74 @@
+[
+  {
+    "task": "Typeface selection and audience",
+    "start_with": [
+      {
+        "path": "Accessible_Typography_for_UX_and_Brand_Systems.md",
+        "source_id": "ATY-S001"
+      }
+    ],
+    "required_context": [
+      "person or organisation goal",
+      "scope, actual audience and conditions",
+      "version, evidence, gaps and actual decision owner",
+      "language, script, typography and device context",
+      "actual comparative reader testing and applicable standards"
+    ],
+    "limitations": "Source-based editorial synthesis of Readability Group writings, not a normative standard or independently peer-reviewed collection. Separate emotional, functional and technical accessibility, legibility, readability, comprehension and reported preference. State audience, language/script, task, size, device and reading conditions; compare candidates with intended readers. Do not claim a universal accessible font, serif/sans rule, universal size, dyslexia diagnosis, inferred emotional response, scientific certainty or conformance. Retain original author attribution and the distinction between linked sources, practitioner accounts, research claims and examples; no linked work is imported or independently validated. Use current actual standards and organisational requirements where needed.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Language, script and technical delivery",
+    "start_with": [
+      {
+        "path": "Accessible_Typography_for_UX_and_Brand_Systems.md",
+        "source_id": "ATY-S001"
+      }
+    ],
+    "required_context": [
+      "person or organisation goal",
+      "scope, actual audience and conditions",
+      "version, evidence, gaps and actual decision owner",
+      "language, script, typography and device context",
+      "actual comparative reader testing and applicable standards"
+    ],
+    "limitations": "Source-based editorial synthesis of Readability Group writings, not a normative standard or independently peer-reviewed collection. Separate emotional, functional and technical accessibility, legibility, readability, comprehension and reported preference. State audience, language/script, task, size, device and reading conditions; compare candidates with intended readers. Do not claim a universal accessible font, serif/sans rule, universal size, dyslexia diagnosis, inferred emotional response, scientific certainty or conformance. Retain original author attribution and the distinction between linked sources, practitioner accounts, research claims and examples; no linked work is imported or independently validated. Use current actual standards and organisational requirements where needed.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Brand and emotional accessibility",
+    "start_with": [
+      {
+        "path": "Accessible_Typography_for_UX_and_Brand_Systems.md",
+        "source_id": "ATY-S001"
+      }
+    ],
+    "required_context": [
+      "person or organisation goal",
+      "scope, actual audience and conditions",
+      "version, evidence, gaps and actual decision owner",
+      "language, script, typography and device context",
+      "actual comparative reader testing and applicable standards"
+    ],
+    "limitations": "Source-based editorial synthesis of Readability Group writings, not a normative standard or independently peer-reviewed collection. Separate emotional, functional and technical accessibility, legibility, readability, comprehension and reported preference. State audience, language/script, task, size, device and reading conditions; compare candidates with intended readers. Do not claim a universal accessible font, serif/sans rule, universal size, dyslexia diagnosis, inferred emotional response, scientific certainty or conformance. Retain original author attribution and the distinction between linked sources, practitioner accounts, research claims and examples; no linked work is imported or independently validated. Use current actual standards and organisational requirements where needed.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Comparative testing and governance",
+    "start_with": [
+      {
+        "path": "Accessible_Typography_for_UX_and_Brand_Systems.md",
+        "source_id": "ATY-S001"
+      }
+    ],
+    "required_context": [
+      "person or organisation goal",
+      "scope, actual audience and conditions",
+      "version, evidence, gaps and actual decision owner",
+      "language, script, typography and device context",
+      "actual comparative reader testing and applicable standards"
+    ],
+    "limitations": "Source-based editorial synthesis of Readability Group writings, not a normative standard or independently peer-reviewed collection. Separate emotional, functional and technical accessibility, legibility, readability, comprehension and reported preference. State audience, language/script, task, size, device and reading conditions; compare candidates with intended readers. Do not claim a universal accessible font, serif/sans rule, universal size, dyslexia diagnosis, inferred emotional response, scientific certainty or conformance. Retain original author attribution and the distinction between linked sources, practitioner accounts, research claims and examples; no linked work is imported or independently validated. Use current actual standards and organisational requirements where needed.",
+    "unresolved_paths": []
+  }
+]
