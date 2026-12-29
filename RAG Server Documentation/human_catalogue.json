@@ -1,0 +1,185 @@
+{
+  "title": "Accessible typography: design and evaluation practice catalogue",
+  "intro": "Navigation to the source-based synthesis by Gareth Ford Williams, Bruno Maag, David Bailey, Michael Mathews and The Readability Group. Preserve attribution and the article’s source and interpretation notes. This is practitioner guidance, not a normative standard, independently peer-reviewed collection or proof of a font’s accessibility.",
+  "rows": [
+    {
+      "group": "Accessibility and reading",
+      "path": "Accessible_Typography_for_UX_and_Brand_Systems.md",
+      "heading": "Emotional accessibility",
+      "label": "Emotional accessibility",
+      "description": "Evaluate whether type communicates the intended brand voice without compromising access.",
+      "evidence": "Research intended audience perception; do not assume uniform feelings."
+    },
+    {
+      "group": "Accessibility and reading",
+      "path": "Accessible_Typography_for_UX_and_Brand_Systems.md",
+      "heading": "Functional accessibility",
+      "label": "Functional accessibility",
+      "description": "Evaluate recognition, reading effort and comprehension in context.",
+      "evidence": "Compare reading tasks at actual settings."
+    },
+    {
+      "group": "Accessibility and reading",
+      "path": "Accessible_Typography_for_UX_and_Brand_Systems.md",
+      "heading": "Technical accessibility",
+      "label": "Technical accessibility",
+      "description": "Ensure required glyphs, shaping, rendering and adaptability work.",
+      "evidence": "Inspect real fonts, fallbacks and supported environments."
+    },
+    {
+      "group": "Accessibility and reading",
+      "path": "Accessible_Typography_for_UX_and_Brand_Systems.md",
+      "heading": "Legibility",
+      "label": "Legibility",
+      "description": "Check accurate character recognition in realistic strings.",
+      "evidence": "Test potentially ambiguous characters and viewing conditions."
+    },
+    {
+      "group": "Accessibility and reading",
+      "path": "Accessible_Typography_for_UX_and_Brand_Systems.md",
+      "heading": "Readability",
+      "label": "Readability",
+      "description": "Assess connected text, spacing, line length and sustained reading.",
+      "evidence": "Use representative passages rather than isolated specimens."
+    },
+    {
+      "group": "Accessibility and reading",
+      "path": "Accessible_Typography_for_UX_and_Brand_Systems.md",
+      "heading": "Comprehension and preference",
+      "label": "Comprehension and preference",
+      "description": "Separate comprehension, performance and personal preference.",
+      "evidence": "Collect distinct evidence rather than treating preference as a pass."
+    },
+    {
+      "group": "Accessibility and reading",
+      "path": "Accessible_Typography_for_UX_and_Brand_Systems.md",
+      "heading": "3. How visual reading informs design",
+      "label": "3. How visual reading informs design",
+      "description": "Use the source’s explanation of visual reading to frame hypotheses.",
+      "evidence": "Do not universalise research or neuroscience claims."
+    },
+    {
+      "group": "Selecting and applying typography",
+      "path": "Accessible_Typography_for_UX_and_Brand_Systems.md",
+      "heading": "Start with the audience and task",
+      "label": "Start with the audience and task",
+      "description": "Choose criteria from the intended reading task, audience, language and device.",
+      "evidence": "Identify representative contexts before selecting type."
+    },
+    {
+      "group": "Selecting and applying typography",
+      "path": "Accessible_Typography_for_UX_and_Brand_Systems.md",
+      "heading": "Do not reduce the decision to serif or sans serif",
+      "label": "Do not reduce the decision to serif or sans serif",
+      "description": "Compare actual typefaces rather than assuming a category is universally accessible.",
+      "evidence": "Use equivalent contextual comparisons."
+    },
+    {
+      "group": "Selecting and applying typography",
+      "path": "Accessible_Typography_for_UX_and_Brand_Systems.md",
+      "heading": "Audit character differentiation",
+      "label": "Audit character differentiation",
+      "description": "Inspect potentially confusing characters and distinguishing features.",
+      "evidence": "Evaluate realistic labels, codes, names and content."
+    },
+    {
+      "group": "Selecting and applying typography",
+      "path": "Accessible_Typography_for_UX_and_Brand_Systems.md",
+      "heading": "Evaluate spacing as part of the type system",
+      "label": "Evaluate spacing as part of the type system",
+      "description": "Evaluate typeface and typographic application together.",
+      "evidence": "Check spacing, line length and reading context."
+    },
+    {
+      "group": "Selecting and applying typography",
+      "path": "Accessible_Typography_for_UX_and_Brand_Systems.md",
+      "heading": "Judge perceived size, not only the numeric size",
+      "label": "Judge perceived size, not only the numeric size",
+      "description": "Compare apparent size and legibility at actual rendered settings.",
+      "evidence": "Record nominal and perceived size and context."
+    },
+    {
+      "group": "Selecting and applying typography",
+      "path": "Accessible_Typography_for_UX_and_Brand_Systems.md",
+      "heading": "5. Brand expression and emotional accessibility",
+      "label": "5. Brand expression and emotional accessibility",
+      "description": "Preserve brand meaning while prioritising functional reading where necessary.",
+      "evidence": "Evaluate emotional and functional outcomes separately."
+    },
+    {
+      "group": "Selecting and applying typography",
+      "path": "Accessible_Typography_for_UX_and_Brand_Systems.md",
+      "heading": "6. Language script and technical delivery",
+      "label": "6. Language script and technical delivery",
+      "description": "Support real writing systems, languages, character coverage and rendering.",
+      "evidence": "Use representative multilingual content and fallbacks."
+    },
+    {
+      "group": "Selecting and applying typography",
+      "path": "Accessible_Typography_for_UX_and_Brand_Systems.md",
+      "heading": "Digital implementation",
+      "label": "Digital implementation",
+      "description": "Verify behaviour across supported devices, settings, resizing and rendering.",
+      "evidence": "Inspect delivered content, not merely a design specimen."
+    },
+    {
+      "group": "Evaluation and governance",
+      "path": "Accessible_Typography_for_UX_and_Brand_Systems.md",
+      "heading": "Test the typeface and the typography separately",
+      "label": "Test the typeface and the typography separately",
+      "description": "Distinguish letterform characteristics from their application.",
+      "evidence": "Compare controlled specimens and realistic layouts."
+    },
+    {
+      "group": "Evaluation and governance",
+      "path": "Accessible_Typography_for_UX_and_Brand_Systems.md",
+      "heading": "Recruit for relevant reading experiences",
+      "label": "Recruit for relevant reading experiences",
+      "description": "Include people with relevant reading needs and contexts.",
+      "evidence": "Do not infer preference from disability labels."
+    },
+    {
+      "group": "Evaluation and governance",
+      "path": "Accessible_Typography_for_UX_and_Brand_Systems.md",
+      "heading": "Measure performance and experience",
+      "label": "Measure performance and experience",
+      "description": "Record distinct reading performance, comprehension and experience outcomes.",
+      "evidence": "Use measures in the source; retain conditions and limitations."
+    },
+    {
+      "group": "Evaluation and governance",
+      "path": "Accessible_Typography_for_UX_and_Brand_Systems.md",
+      "heading": "Compare candidates rather than testing one in isolation",
+      "label": "Compare candidates rather than testing one in isolation",
+      "description": "Compare appropriate candidate type systems using equivalent tasks.",
+      "evidence": "Record comparison settings, trade-offs and uncertainty."
+    },
+    {
+      "group": "Evaluation and governance",
+      "path": "Accessible_Typography_for_UX_and_Brand_Systems.md",
+      "heading": "Governance principles",
+      "label": "Governance principles",
+      "description": "Specify evidence-led defaults, alternatives and local responsibilities.",
+      "evidence": "Use context-specific decisions rather than universal font rules."
+    },
+    {
+      "group": "Evaluation and governance",
+      "path": "Accessible_Typography_for_UX_and_Brand_Systems.md",
+      "heading": "Rules for AI-assisted design",
+      "label": "Rules for AI-assisted design",
+      "description": "Keep recommendations grounded, qualified and under human authority.",
+      "evidence": "Escalate unsupported and consequential claims."
+    },
+    {
+      "group": "Evaluation and governance",
+      "path": "Accessible_Typography_for_UX_and_Brand_Systems.md",
+      "heading": "Decision record for machine-managed systems",
+      "label": "Decision record for machine-managed systems",
+      "description": "Capture the rationale, scope and evidence for a local typographic decision.",
+      "evidence": "Template only; record actual observations and owner."
+    }
+  ],
+  "source_sha256": {
+    "Accessible_Typography_for_UX_and_Brand_Systems.md": "17b0d313402c2ce5718b57e3ad89bd29a9e26f7c29327dd654a81087ec742324"
+  }
+}

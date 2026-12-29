@@ -21,6 +21,8 @@ purpose: "Repository-local guidance for AI agents and contributors working on ac
 
 # AGENTS.md
 
+Use the [human-readable catalogue](RAG%20Server%20Documentation/Human_Readable_Catalogue.md) to locate owning guidance and evidence routes. It is a navigation aid, not independent evidence or a record of executed tests; use the canonical sources at the same revision. It is outside the curated dataset export.
+
 This repository is a knowledge base on accessible typography for UX and brand systems. This file defines the operating rules for AI agents, editors, and reviewers working in this repository.
 
 This document is advisory and repository-local. It is not an executable policy engine, a deployment configuration, a compliance system, or a guarantee that any external service or human approval process exists. The repository does not currently include a runtime enforcement mechanism for these instructions, so they should be treated as a decision aid and review standard.

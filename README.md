@@ -1,5 +1,7 @@
 # Accessible Typography for UX and Brand Systems
 
+Use the [human-readable catalogue](RAG%20Server%20Documentation/Human_Readable_Catalogue.md) to locate owning guidance and evidence routes. It is a navigation aid, not independent evidence or a record of executed tests; use the canonical sources at the same revision. It is outside the curated dataset export.
+
 A curated repository containing the combined writings of The Readability Group in a single, structured source document on accessible typography for UX, brand, and design-system work.
 
 This project is intended to support:
